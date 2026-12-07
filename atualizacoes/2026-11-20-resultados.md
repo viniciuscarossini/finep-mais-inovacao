@@ -2,6 +2,8 @@
 
 Documento único com os resultados de todos os editais da rodada de 20/11/2026: indicadores, propostas Bosch em análise e aprovadas. Os nomes dos editais seguem o painel (`index.html`).
 
+Atualização de 05/12/2026: Economia Circular, Tecnologias Digitais e Transição Energética (status e aprovadas conforme prints de 05/12).
+
 ## Regras de cálculo
 
 - Taxa histórica = aprovadas ÷ (aprovadas + indeferidas + reprovadas).
@@ -16,16 +18,16 @@ Documento único com os resultados de todos os editais da rodada de 20/11/2026: 
 
 | Edital | Orçamento (R$ mi) | Aprovadas | Indeferidas | Reprovadas | Em análise | Subvenção aprovada (R$ mi) | Taxa histórica | Ticket médio (R$ mi) | Saldo para aprovação (R$ mi) |
 |---|---|---|---|---|---|---|---|---|---|
-| Economia Circular | 150,0 | 15 | 56 | 29 | 363 | 109,3 | 15,0% | 7,3 | 40,7 |
+| Economia Circular | 150,0 | 16 | 56 | 29 | 362 | 114,3 | 15,8% | 7,1 | 35,7 |
 | Mobilidade | 203,8 | 6 | 49 | 8 | 134 | 52,1 | 9,5% | 8,7 | 151,7 |
 | Semicon | 100,0 | 1 | 10 | 1 | 30 | 33,2 | 8,3% | 33,2 | 66,8 |
 | Tecnologias Digitais | 300,0 | 16 | 74 | 17 | 471 | 158,2 | 15,0% | 9,9 | 141,8 |
 | Transformação Mineral | 500,0 | 11 | 26 | 8 | 109 | 141,8 | 24,4% | 12,9 | 358,2 |
-| Transição Energética | 514,0 | 19 | 114 | 56 | 228 | 245,9 | 10,1% | 12,9 | 268,1 |
+| Transição Energética | 514,0 | 19 | 117 | 58 | 223 | 245,9 | 9,8% | 12,9 | 268,1 |
 | Cadeias Agro | 450,0 | 28 | 91 | 25 | 433 | 284,4 | 19,4% | 10,2 | 165,6 |
 | Saúde / Empresas | 300,0 | 18 | 97 | 20 | 175 | 172,7 | 13,3% | 9,6 | 127,3 |
 | Defesa | 600,0 | 9 | 35 | 5 | 55 | 291,1 | 18,4% | 32,3 | 308,9 |
-| **Total** | **3.117,8** | **123** | **552** | **169** | **1998** | **1.488,9** | | | **1.628,9** |
+| **Total** | **3.117,8** | **124** | **555** | **171** | **1992** | **1.493,8** | | | **1.624,0** |
 
 Observação: os totais de Mobilidade (134 em análise) e Cadeias Agro (433 em análise) seguem divergentes do BI (131 e 416). Ver pendências.
 
@@ -35,7 +37,7 @@ Observação: os totais de Mobilidade (134 em análise) e Cadeias Agro (433 em a
 
 | Ref | Empresa | Linha | Subvenção (R$ mi) | Posição | Saldo da fila (R$ mi) | Oportunidade |
 |---|---|---|---|---|---|---|
-| #2024227 | ROBERT BOSCH LIMITADA | Linha 1 | 6,9 | 136 de 363 (135 à frente), pela ordem de outubro | -106,9 | Muito baixa |
+| #2024227 | ROBERT BOSCH LIMITADA | Linha 1 | 6,9 | 135 de 362 (134 à frente), pela ordem de outubro | -115,9 | Muito baixa |
 
 ### Tecnologias Digitais
 
@@ -48,14 +50,15 @@ Observação: os totais de Mobilidade (134 em análise) e Cadeias Agro (433 em a
 
 | Ref | Empresa | Linha | Subvenção (R$ mi) | Posição | Saldo da fila (R$ mi) | Oportunidade |
 |---|---|---|---|---|---|---|
-| 4238/26 | ROBERT BOSCH LIMITADA | Linha 7 | 7,02 | 60 de 228 (59 à frente) | 191,3 | Alta |
+| 4238/26 | ROBERT BOSCH LIMITADA | Linha 7 | 7,02 | 56 de 223 (55 à frente) | 198,3 | Alta |
 
 ## Aprovadas por edital
 
-### Economia Circular (15 aprovadas)
+### Economia Circular (16 aprovadas)
 
 | Ref | Proponente | Linha | UF | Subvenção (R$ mi) | Status do contrato | Descrição resumida |
 |---|---|---|---|---|---|---|
+| 2596/26 | Veronese Indústria de Produtos Químicos LTDA | L1 | SP | 4,9 | Em contratação | Sim |
 | 0508/26 | Kata Machines & Systems LTDA | L4 | PR | 5,0 | Em Execução | Sim |
 | 0540/26 | WATERFY PARTNERS PARTICIPACOES S.A | L3 | SP | 5,6 | Em Execução | Sim |
 | 0541/26 | Yattó Economia Circular LTDA. | L4 | SP | 9,0 | Em Execução | Sim |
