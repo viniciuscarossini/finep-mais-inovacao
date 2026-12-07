@@ -19,13 +19,13 @@ Documento único com os resultados de todos os editais da rodada de 20/11/2026: 
 | Economia Circular | 150,0 | 15 | 56 | 29 | 363 | 109,3 | 15,0% | 7,3 | 40,7 |
 | Mobilidade | 203,8 | 6 | 49 | 8 | 134 | 52,1 | 9,5% | 8,7 | 151,7 |
 | Semicon | 100,0 | 1 | 10 | 1 | 30 | 33,2 | 8,3% | 33,2 | 66,8 |
-| Tecnologias Digitais | 300,0 | 15 | 74 | 17 | 472 | 149,8 | 14,2% | 10,0 | 150,2 |
+| Tecnologias Digitais | 300,0 | 16 | 74 | 17 | 471 | 158,2 | 15,0% | 9,9 | 141,8 |
 | Transformação Mineral | 500,0 | 11 | 26 | 8 | 109 | 141,8 | 24,4% | 12,9 | 358,2 |
 | Transição Energética | 514,0 | 19 | 114 | 56 | 228 | 245,9 | 10,1% | 12,9 | 268,1 |
 | Cadeias Agro | 450,0 | 28 | 91 | 25 | 433 | 284,4 | 19,4% | 10,2 | 165,6 |
 | Saúde / Empresas | 300,0 | 18 | 97 | 20 | 175 | 172,7 | 13,3% | 9,6 | 127,3 |
 | Defesa | 600,0 | 9 | 35 | 5 | 55 | 291,1 | 18,4% | 32,3 | 308,9 |
-| **Total** | **3.117,8** | **122** | **552** | **169** | **1999** | **1.480,5** | | | **1.637,3** |
+| **Total** | **3.117,8** | **123** | **552** | **169** | **1998** | **1.488,9** | | | **1.628,9** |
 
 Observação: os totais de Mobilidade (134 em análise) e Cadeias Agro (433 em análise) seguem divergentes do BI (131 e 416). Ver pendências.
 
@@ -41,8 +41,8 @@ Observação: os totais de Mobilidade (134 em análise) e Cadeias Agro (433 em a
 
 | Ref | Empresa | Linha | Subvenção (R$ mi) | Posição | Saldo da fila (R$ mi) | Oportunidade |
 |---|---|---|---|---|---|---|
-| 4114/26 | BISB - BOSCH SOLUÇÕES INTEGRADAS | Linha 1 | 10,16 | 101 de 472 (100 à frente) | 8,8 | Média |
-| 4930/26 | ROBERT BOSCH LIMITADA | Linha 3 | 6,01 | 278 de 472 (277 à frente) | -241,4 | Muito baixa |
+| 4114/26 | BISB - BOSCH SOLUÇÕES INTEGRADAS | Linha 1 | 10,16 | 100 de 471 (99 à frente) | -4,5 | Muito baixa |
+| 4930/26 | ROBERT BOSCH LIMITADA | Linha 3 | 6,01 | 277 de 471 (276 à frente) | -266,2 | Muito baixa |
 
 ### Transição Energética
 
@@ -89,7 +89,7 @@ Observação: os totais de Mobilidade (134 em análise) e Cadeias Agro (433 em a
 |---|---|---|---|---|---|---|
 | 3042/26 | Chipus Microeletrônica S.A. | L1 | SC | 33,2 | Em contratação | Sim |
 
-### Tecnologias Digitais (15 aprovadas)
+### Tecnologias Digitais (16 aprovadas)
 
 | Ref | Proponente | Linha | UF | Subvenção (R$ mi) | Status do contrato | Descrição resumida |
 |---|---|---|---|---|---|---|
@@ -104,6 +104,7 @@ Observação: os totais de Mobilidade (134 em análise) e Cadeias Agro (433 em a
 | 3067/26 | INDIGO HIVE CONSULTORIA EM TECNOLOGIA DA INFORMACAO S.A. Proponente | L6 | SP | 5,1 | Em contratação | Sim |
 | 3073/26 | Noleak Tecnologia da Informacao LTDA | L6 | GO | 10,8 | Em contratação | Sim |
 | 1087/26 | ALTAVE INDÚSTRIA, COMÉRCIO E EXPORTAÇÃO DE AERONAVES S.A | L6 | SP | 7,8 | Em contratação | Sim |
+| 3075/26 | Infantia Ltda | L4 | ES | 8,4 | Em contratação | Sim |
 | 3056/26 | Volkswagen | L1 | SP | 5,0 | Em contratação | Sim |
 | 1712/26 | DTO SISTEMAS EM SAUDE S/A | L6 | SP | 7,2 | Em contratação | Sim |
 | 1793/26 | DTLABS TECNOLOGIA S.A. | L3 | SP | 6,2 | Em contratação | Sim |
