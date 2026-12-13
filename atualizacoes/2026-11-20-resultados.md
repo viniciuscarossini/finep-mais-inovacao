@@ -2,10 +2,6 @@
 
 Documento único com os resultados de todos os editais da rodada de 20/11/2026: indicadores, propostas Bosch em análise e aprovadas. Os nomes dos editais seguem o painel (`index.html`).
 
-Atualização de 05/12/2026: Economia Circular, Tecnologias Digitais e Transição Energética (status e aprovadas conforme prints de 05/12).
-
-Atualização de 11/12/2026: Transição Energética (4094/26 aprovada; 36 propostas com status ou rótulo corrigidos conforme print de não aprovados de 11/12).
-
 ## Regras de cálculo
 
 - Taxa histórica = aprovadas ÷ (aprovadas + indeferidas + reprovadas).
@@ -20,16 +16,16 @@ Atualização de 11/12/2026: Transição Energética (4094/26 aprovada; 36 propo
 
 | Edital | Orçamento (R$ mi) | Aprovadas | Indeferidas | Reprovadas | Em análise | Subvenção aprovada (R$ mi) | Taxa histórica | Ticket médio (R$ mi) | Saldo para aprovação (R$ mi) |
 |---|---|---|---|---|---|---|---|---|---|
-| Economia Circular | 150,0 | 16 | 56 | 29 | 362 | 114,3 | 15,8% | 7,1 | 35,7 |
+| Economia Circular | 150,0 | 15 | 56 | 29 | 363 | 109,3 | 15,0% | 7,3 | 40,7 |
 | Mobilidade | 203,8 | 6 | 49 | 8 | 134 | 52,1 | 9,5% | 8,7 | 151,7 |
 | Semicon | 100,0 | 1 | 10 | 1 | 30 | 33,2 | 8,3% | 33,2 | 66,8 |
-| Tecnologias Digitais | 300,0 | 16 | 74 | 17 | 471 | 158,2 | 15,0% | 9,9 | 141,8 |
+| Tecnologias Digitais | 300,0 | 15 | 74 | 17 | 472 | 149,8 | 14,2% | 10,0 | 150,2 |
 | Transformação Mineral | 500,0 | 11 | 26 | 8 | 109 | 141,8 | 24,4% | 12,9 | 358,2 |
-| Transição Energética | 514,0 | 20 | 139 | 39 | 219 | 253,7 | 10,1% | 12,7 | 260,3 |
+| Transição Energética | 514,0 | 19 | 114 | 56 | 228 | 245,9 | 10,1% | 12,9 | 268,1 |
 | Cadeias Agro | 450,0 | 28 | 91 | 25 | 433 | 284,4 | 19,4% | 10,2 | 165,6 |
 | Saúde / Empresas | 300,0 | 18 | 97 | 20 | 175 | 172,7 | 13,3% | 9,6 | 127,3 |
 | Defesa | 600,0 | 9 | 35 | 5 | 55 | 291,1 | 18,4% | 32,3 | 308,9 |
-| **Total** | **3.117,8** | **125** | **577** | **152** | **1988** | **1.501,6** | | | **1.616,2** |
+| **Total** | **3.117,8** | **122** | **552** | **169** | **1999** | **1.480,5** | | | **1.637,3** |
 
 Observação: os totais de Mobilidade (134 em análise) e Cadeias Agro (433 em análise) seguem divergentes do BI (131 e 416). Ver pendências.
 
@@ -39,30 +35,27 @@ Observação: os totais de Mobilidade (134 em análise) e Cadeias Agro (433 em a
 
 | Ref | Empresa | Linha | Subvenção (R$ mi) | Posição | Saldo da fila (R$ mi) | Oportunidade |
 |---|---|---|---|---|---|---|
-| #2024227 | ROBERT BOSCH LIMITADA | Linha 1 | 6,9 | 135 de 362 (134 à frente), pela ordem de outubro | -115,9 | Muito baixa |
+| #2024227 | ROBERT BOSCH LIMITADA | Linha 1 | 6,9 | 136 de 363 (135 à frente), pela ordem de outubro | -106,9 | Muito baixa |
 
 ### Tecnologias Digitais
 
 | Ref | Empresa | Linha | Subvenção (R$ mi) | Posição | Saldo da fila (R$ mi) | Oportunidade |
 |---|---|---|---|---|---|---|
-| 4114/26 | BISB - BOSCH SOLUÇÕES INTEGRADAS | Linha 1 | 10,16 | 100 de 471 (99 à frente) | -4,5 | Muito baixa |
-| 4930/26 | ROBERT BOSCH LIMITADA | Linha 3 | 6,01 | 277 de 471 (276 à frente) | -266,2 | Muito baixa |
+| 4114/26 | BISB - BOSCH SOLUÇÕES INTEGRADAS | Linha 1 | 10,16 | 101 de 472 (100 à frente) | 8,8 | Média |
+| 4930/26 | ROBERT BOSCH LIMITADA | Linha 3 | 6,01 | 278 de 472 (277 à frente) | -241,4 | Muito baixa |
 
 ### Transição Energética
 
 | Ref | Empresa | Linha | Subvenção (R$ mi) | Posição | Saldo da fila (R$ mi) | Oportunidade |
 |---|---|---|---|---|---|---|
-| 4238/26 | ROBERT BOSCH LIMITADA | Linha 7 | 7,02 | 68 de 219 (67 à frente) | 174,4 | Alta |
-
-Posição do CGC-Sensor pela sequência do print de em análise de 11/12. Com a mesma sequência, a 4067/26 (Remotia Serviços) passou de reprovada para em análise.
+| 4238/26 | ROBERT BOSCH LIMITADA | Linha 7 | 7,02 | 60 de 228 (59 à frente) | 191,3 | Alta |
 
 ## Aprovadas por edital
 
-### Economia Circular (16 aprovadas)
+### Economia Circular (15 aprovadas)
 
 | Ref | Proponente | Linha | UF | Subvenção (R$ mi) | Status do contrato | Descrição resumida |
 |---|---|---|---|---|---|---|
-| 2596/26 | Veronese Indústria de Produtos Químicos LTDA | L1 | SP | 4,9 | Em contratação | Sim |
 | 0508/26 | Kata Machines & Systems LTDA | L4 | PR | 5,0 | Em Execução | Sim |
 | 0540/26 | WATERFY PARTNERS PARTICIPACOES S.A | L3 | SP | 5,6 | Em Execução | Sim |
 | 0541/26 | Yattó Economia Circular LTDA. | L4 | SP | 9,0 | Em Execução | Sim |
@@ -96,7 +89,7 @@ Posição do CGC-Sensor pela sequência do print de em análise de 11/12. Com a 
 |---|---|---|---|---|---|---|
 | 3042/26 | Chipus Microeletrônica S.A. | L1 | SC | 33,2 | Em contratação | Sim |
 
-### Tecnologias Digitais (16 aprovadas)
+### Tecnologias Digitais (15 aprovadas)
 
 | Ref | Proponente | Linha | UF | Subvenção (R$ mi) | Status do contrato | Descrição resumida |
 |---|---|---|---|---|---|---|
@@ -111,7 +104,6 @@ Posição do CGC-Sensor pela sequência do print de em análise de 11/12. Com a 
 | 3067/26 | INDIGO HIVE CONSULTORIA EM TECNOLOGIA DA INFORMACAO S.A. Proponente | L6 | SP | 5,1 | Em contratação | Sim |
 | 3073/26 | Noleak Tecnologia da Informacao LTDA | L6 | GO | 10,8 | Em contratação | Sim |
 | 1087/26 | ALTAVE INDÚSTRIA, COMÉRCIO E EXPORTAÇÃO DE AERONAVES S.A | L6 | SP | 7,8 | Em contratação | Sim |
-| 3075/26 | Infantia Ltda | L4 | ES | 8,4 | Em contratação | Sim |
 | 3056/26 | Volkswagen | L1 | SP | 5,0 | Em contratação | Sim |
 | 1712/26 | DTO SISTEMAS EM SAUDE S/A | L6 | SP | 7,2 | Em contratação | Sim |
 | 1793/26 | DTLABS TECNOLOGIA S.A. | L3 | SP | 6,2 | Em contratação | Sim |
@@ -133,7 +125,7 @@ Posição do CGC-Sensor pela sequência do print de em análise de 11/12. Com a 
 | 3028/26 | BEMISA PARTICIPACOES S.A. | L1 | MG | 17,5 | Em contratação | Sim |
 | 1875/26 | MBR - Minerais do Brasil Ltda | L1 | MG | 5,1 | Em contratação | Sim |
 
-### Transição Energética (20 aprovadas)
+### Transição Energética (19 aprovadas)
 
 | Ref | Proponente | Linha | UF | Subvenção (R$ mi) | Status do contrato | Descrição resumida |
 |---|---|---|---|---|---|---|
@@ -156,7 +148,6 @@ Posição do CGC-Sensor pela sequência do print de em análise de 11/12. Com a 
 | 2573/26 | APOLO ENERGIA PARTICIPACOES SA | L6 | RS | 17,1 | Em contratação | Sim |
 | 1773/26 | HION Soluções e Tecnologia LTDA | L3 | SP | 5,3 | Em contratação | Sim |
 | 2584/26 | Indmor Indústria de Máquinas Ltda | L7 | SP | 14,9 | Em contratação | Sim |
-| 4094/26 | REFINARIA DE MATARIPE S.A. | L7 | BA | 7,8 | Em contratação | Sim |
 
 ### Cadeias Agro (28 aprovadas)
 
