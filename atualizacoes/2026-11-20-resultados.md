@@ -4,6 +4,8 @@ Documento único com os resultados de todos os editais da rodada de 20/11/2026: 
 
 Atualização de 05/12/2026: Economia Circular, Tecnologias Digitais e Transição Energética (status e aprovadas conforme prints de 05/12).
 
+Atualização de 11/12/2026: Transição Energética (4094/26 aprovada; 36 propostas com status ou rótulo corrigidos conforme print de não aprovados de 11/12).
+
 ## Regras de cálculo
 
 - Taxa histórica = aprovadas ÷ (aprovadas + indeferidas + reprovadas).
@@ -23,11 +25,11 @@ Atualização de 05/12/2026: Economia Circular, Tecnologias Digitais e Transiç�
 | Semicon | 100,0 | 1 | 10 | 1 | 30 | 33,2 | 8,3% | 33,2 | 66,8 |
 | Tecnologias Digitais | 300,0 | 16 | 74 | 17 | 471 | 158,2 | 15,0% | 9,9 | 141,8 |
 | Transformação Mineral | 500,0 | 11 | 26 | 8 | 109 | 141,8 | 24,4% | 12,9 | 358,2 |
-| Transição Energética | 514,0 | 19 | 117 | 58 | 223 | 245,9 | 9,8% | 12,9 | 268,1 |
+| Transição Energética | 514,0 | 20 | 139 | 39 | 219 | 253,7 | 10,1% | 12,7 | 260,3 |
 | Cadeias Agro | 450,0 | 28 | 91 | 25 | 433 | 284,4 | 19,4% | 10,2 | 165,6 |
 | Saúde / Empresas | 300,0 | 18 | 97 | 20 | 175 | 172,7 | 13,3% | 9,6 | 127,3 |
 | Defesa | 600,0 | 9 | 35 | 5 | 55 | 291,1 | 18,4% | 32,3 | 308,9 |
-| **Total** | **3.117,8** | **124** | **555** | **171** | **1992** | **1.493,8** | | | **1.624,0** |
+| **Total** | **3.117,8** | **125** | **577** | **152** | **1988** | **1.501,6** | | | **1.616,2** |
 
 Observação: os totais de Mobilidade (134 em análise) e Cadeias Agro (433 em análise) seguem divergentes do BI (131 e 416). Ver pendências.
 
@@ -50,7 +52,9 @@ Observação: os totais de Mobilidade (134 em análise) e Cadeias Agro (433 em a
 
 | Ref | Empresa | Linha | Subvenção (R$ mi) | Posição | Saldo da fila (R$ mi) | Oportunidade |
 |---|---|---|---|---|---|---|
-| 4238/26 | ROBERT BOSCH LIMITADA | Linha 7 | 7,02 | 56 de 223 (55 à frente) | 198,3 | Alta |
+| 4238/26 | ROBERT BOSCH LIMITADA | Linha 7 | 7,02 | 68 de 219 (67 à frente) | 174,4 | Alta |
+
+Posição do CGC-Sensor pela sequência do print de em análise de 11/12. Com a mesma sequência, a 4067/26 (Remotia Serviços) passou de reprovada para em análise.
 
 ## Aprovadas por edital
 
@@ -129,7 +133,7 @@ Observação: os totais de Mobilidade (134 em análise) e Cadeias Agro (433 em a
 | 3028/26 | BEMISA PARTICIPACOES S.A. | L1 | MG | 17,5 | Em contratação | Sim |
 | 1875/26 | MBR - Minerais do Brasil Ltda | L1 | MG | 5,1 | Em contratação | Sim |
 
-### Transição Energética (19 aprovadas)
+### Transição Energética (20 aprovadas)
 
 | Ref | Proponente | Linha | UF | Subvenção (R$ mi) | Status do contrato | Descrição resumida |
 |---|---|---|---|---|---|---|
@@ -152,6 +156,7 @@ Observação: os totais de Mobilidade (134 em análise) e Cadeias Agro (433 em a
 | 2573/26 | APOLO ENERGIA PARTICIPACOES SA | L6 | RS | 17,1 | Em contratação | Sim |
 | 1773/26 | HION Soluções e Tecnologia LTDA | L3 | SP | 5,3 | Em contratação | Sim |
 | 2584/26 | Indmor Indústria de Máquinas Ltda | L7 | SP | 14,9 | Em contratação | Sim |
+| 4094/26 | REFINARIA DE MATARIPE S.A. | L7 | BA | 7,8 | Em contratação | Sim |
 
 ### Cadeias Agro (28 aprovadas)
 
