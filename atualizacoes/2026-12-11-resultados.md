@@ -12,7 +12,7 @@ Atualização de 11/12/2026: Economia Circular (publicação completa de 11/12 v
 - Ticket médio = subvenção aprovada ÷ aprovadas.
 - Aprovações esperadas = propostas em análise × taxa histórica.
 - Saldo para aprovação = orçamento − subvenção aprovada.
-- Posição Bosch = ordem entre as propostas em análise. Regra nova (14/12/2026), usada na Economia Circular, em Tecnologias Digitais e na Transição Energética de 11/12: primeiro Análise de Mérito, depois Habilitação; dentro de cada fase, data de envio; empate, sequência no print. Nos demais editais, número do código de referência.
+- Posição Bosch = ordem entre as propostas em análise. Regra nova (14/12/2026), usada na Economia Circular, em Tecnologias Digitais e na Transição Energética de 11/12: primeiro Análise de Mérito, depois Habilitação; dentro de cada fase, pelo código do projeto; propostas sem código (#) vêm depois das codificadas da mesma fase, por data de envio e depois sequência na fonte (ajuste do usuário em 14/12/2026). Nos demais editais, número do código de referência.
 - Saldo da fila (Bosch) = saldo para aprovação − propostas à frente × taxa × ticket médio.
 - Oportunidade (regra definida pelo usuário em 14/12/2026): n = (saldo da fila − subvenção da proposta) ÷ ticket médio = propostas aprovadas que ainda cabem depois da Bosch. Muito alta se n > 5; Alta se 3 ≤ n ≤ 5; Média se 1 ≤ n < 3. Com saldo da fila negativo: Baixa se, em módulo, for até 3x a subvenção da proposta; Muito baixa se for mais de 3x. Saldo da fila positivo com menos de 1 proposta cabendo depois da Bosch = Média.
 
@@ -52,9 +52,9 @@ Observação: os totais de Mobilidade (134 em análise) e Cadeias Agro (433 em a
 
 | Ref | Empresa | Linha | Subvenção (R$ mi) | Posição | Saldo da fila (R$ mi) | Oportunidade |
 |---|---|---|---|---|---|---|
-| 4238/26 | ROBERT BOSCH LIMITADA | Linha 7 | 7,02 | 62 de 219 (61 à frente) | 182,1 | Muito alta |
+| 4238/26 | ROBERT BOSCH LIMITADA | Linha 7 | 7,02 | 52 de 219 (51 à frente) | 194,9 | Muito alta |
 
-Posição do CGC-Sensor pela regra nova da fila (fase, data de envio, sequência), na reavaliação de 11/12 validada em 14/12. Com a mesma sequência, a 4067/26 (Remotia Serviços) passou de reprovada para em análise.
+Posição do CGC-Sensor pela regra da fila (fase, código do projeto; sem código, data de envio), na reavaliação de 11/12 validada em 14/12. Com a mesma sequência, a 4067/26 (Remotia Serviços) passou de reprovada para em análise.
 
 ## Aprovadas por edital
 
