@@ -14,7 +14,7 @@ Atualização de 11/12/2026: Economia Circular (publicação completa de 11/12 v
 - Saldo para aprovação = orçamento − subvenção aprovada.
 - Posição Bosch = ordem entre as propostas em análise. Regra nova (14/12/2026), usada na Economia Circular, em Tecnologias Digitais e na Transição Energética de 11/12: primeiro Análise de Mérito, depois Habilitação; dentro de cada fase, data de envio; empate, sequência no print. Nos demais editais, número do código de referência.
 - Saldo da fila (Bosch) = saldo para aprovação − propostas à frente × taxa × ticket médio.
-- Oportunidade: Muito baixa se o saldo da fila for negativo. Senão, após descontar a subvenção da proposta: Baixa se negativo; n = saldo ÷ ticket: n ≥ 5 Alta, 3 ≤ n < 5 Média, n < 3 Baixa. Exceção: 4114/26 = Média, definida pelo usuário.
+- Oportunidade (regra definida pelo usuário em 14/12/2026): n = (saldo da fila − subvenção da proposta) ÷ ticket médio = propostas aprovadas que ainda cabem depois da Bosch. Muito alta se n > 5; Alta se 3 ≤ n ≤ 5; Média se 1 ≤ n < 3. Com saldo da fila negativo: Baixa se, em módulo, for até 2x a subvenção da proposta; Muito baixa se for mais de 3x.
 
 ## Visão geral por edital
 
@@ -45,14 +45,14 @@ Observação: os totais de Mobilidade (134 em análise) e Cadeias Agro (433 em a
 
 | Ref | Empresa | Linha | Subvenção (R$ mi) | Posição | Saldo da fila (R$ mi) | Oportunidade |
 |---|---|---|---|---|---|---|
-| 4114/26 | BISB - BOSCH SOLUÇÕES INTEGRADAS | Linha 1 | 10,16 | 100 de 706 (99 à frente) | -4,6 | Muito baixa |
+| 4114/26 | BISB - BOSCH SOLUÇÕES INTEGRADAS | Linha 1 | 10,16 | 100 de 706 (99 à frente) | -4,6 | Baixa |
 | 4930/26 | ROBERT BOSCH LIMITADA | Linha 3 | 6,01 | 277 de 706 (276 à frente) | -266,2 | Muito baixa |
 
 ### Transição Energética
 
 | Ref | Empresa | Linha | Subvenção (R$ mi) | Posição | Saldo da fila (R$ mi) | Oportunidade |
 |---|---|---|---|---|---|---|
-| 4238/26 | ROBERT BOSCH LIMITADA | Linha 7 | 7,02 | 62 de 219 (61 à frente) | 182,1 | Alta |
+| 4238/26 | ROBERT BOSCH LIMITADA | Linha 7 | 7,02 | 62 de 219 (61 à frente) | 182,1 | Muito alta |
 
 Posição do CGC-Sensor pela regra nova da fila (fase, data de envio, sequência), na reavaliação de 11/12 validada em 14/12. Com a mesma sequência, a 4067/26 (Remotia Serviços) passou de reprovada para em análise.
 
@@ -239,5 +239,5 @@ Posição do CGC-Sensor pela regra nova da fila (fase, data de envio, sequência
 - Cadeias Agro: em análise 433 no painel contra 416 no BI, e solicitado R$ 4.344,6 mi contra R$ 4.168 mi. Lista de em análise em 7 partes ainda não transcrita por completo.
 - Transformação Mineral: faltam casar 30 códigos novos e 26 entradas "#" do painel por CNPJ e valor.
 - Visão Geral: cards recalculados em 14/12 pela soma das propostas do painel (3.077 submetidas, 127 aprovadas, 732 indeferidas e reprovadas, R$ 1.517,8 mi aprovados, saldo de R$ 1.600,0 mi). A base Out/26 (2.769 submetidas) foi mantida como comparação.
-- Oportunidade da 4114/26: a regra acima cita exceção "Média", mas painel e registro mostram Muito baixa. Aguardando confirmação.
+- Regra de oportunidade sem faixa definida para saldo da fila negativo entre 2x e 3x a subvenção, e para saldo positivo com menos de 1 proposta cabendo depois da Bosch (nenhuma proposta atual cai nesses casos).
 - Próxima atualização: 27/11/2026.
