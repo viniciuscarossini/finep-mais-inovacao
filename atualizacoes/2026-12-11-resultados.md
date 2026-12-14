@@ -14,7 +14,7 @@ Atualização de 11/12/2026: Economia Circular (publicação completa de 11/12 v
 - Saldo para aprovação = orçamento − subvenção aprovada.
 - Posição Bosch = ordem entre as propostas em análise. Regra nova (14/12/2026), usada na Economia Circular, em Tecnologias Digitais e na Transição Energética de 11/12: primeiro Análise de Mérito, depois Habilitação; dentro de cada fase, data de envio; empate, sequência no print. Nos demais editais, número do código de referência.
 - Saldo da fila (Bosch) = saldo para aprovação − propostas à frente × taxa × ticket médio.
-- Oportunidade (regra definida pelo usuário em 14/12/2026): n = (saldo da fila − subvenção da proposta) ÷ ticket médio = propostas aprovadas que ainda cabem depois da Bosch. Muito alta se n > 5; Alta se 3 ≤ n ≤ 5; Média se 1 ≤ n < 3. Com saldo da fila negativo: Baixa se, em módulo, for até 3x a subvenção da proposta; Muito baixa se for mais de 3x. Saldo da fila positivo com menos de 1 proposta cabendo depois da Bosch = Média.
+- Oportunidade (regra definida pelo usuário em 14/12/2026): n = (saldo da fila − subvenção da proposta) ÷ ticket médio = propostas aprovadas que ainda cabem depois da Bosch. Muito alta se n > 5; Alta se 3 ≤ n ≤ 5; Média se 1 ≤ n < 3. Com saldo da fila negativo: Baixa se, em módulo, for até 2x a subvenção da proposta; Muito baixa se for mais de 2x. Saldo da fila positivo com menos de 1 proposta cabendo depois da Bosch = Média.
 
 ## Visão geral por edital
 
