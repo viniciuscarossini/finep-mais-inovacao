@@ -4,7 +4,7 @@ Documento com os resultados de todos os editais na atualização de 11/12/2026 (
 
 Atualização de 05/12/2026: Economia Circular, Tecnologias Digitais e Transição Energética (status e aprovadas conforme prints de 05/12).
 
-Atualização de 11/12/2026: Transição Energética (4094/26 aprovada; não aprovados e 4067/26 em análise conforme prints de 11/12) e Tecnologias Digitais (aprovadas inalteradas; 10 propostas com rótulo corrigido conforme print de não aprovados de 11/12; em análise não enviada, mantém status anterior).
+Atualização de 11/12/2026: Economia Circular (publicação completa de 11/12 validada em 14/12, com cadastro de #1844495, #1883610 e #2087932 corrigido: 0788/26 e 3898/26 aprovadas, 3886/26, 3890/26 e 3997/26 indeferidas; linhas de 4010/26 e #1813763 corrigidas; fila pela regra nova), Transição Energética (reavaliação completa de 11/12 validada em 14/12: 4094/26 aprovada; 36 rótulos indeferida/reprovada corrigidos conforme a lista; cadastro de 2541, 4209, 4249, 4353, 4492 e 4554 corrigido; 4067/26 em análise; fila pela regra nova) e Tecnologias Digitais (reavaliação completa de 11/12 validada em 14/12: aprovadas inalteradas; os 10 rótulos indeferida/reprovada voltaram ao da lista, iguais a 05/12; em análise passa a 706, com 235 propostas novas em Habilitação enviadas de 12 a 14/10; fila pela regra nova).
 
 ## Regras de cálculo
 
@@ -12,7 +12,7 @@ Atualização de 11/12/2026: Transição Energética (4094/26 aprovada; não apr
 - Ticket médio = subvenção aprovada ÷ aprovadas.
 - Aprovações esperadas = propostas em análise × taxa histórica.
 - Saldo para aprovação = orçamento − subvenção aprovada.
-- Posição Bosch = ordem entre as propostas em análise pelo número do código de referência.
+- Posição Bosch = ordem entre as propostas em análise. Regra nova (14/12/2026), usada na Economia Circular, em Tecnologias Digitais e na Transição Energética de 11/12: primeiro Análise de Mérito, depois Habilitação; dentro de cada fase, data de envio; empate, sequência no print. Nos demais editais, número do código de referência.
 - Saldo da fila (Bosch) = saldo para aprovação − propostas à frente × taxa × ticket médio.
 - Oportunidade: Muito baixa se o saldo da fila for negativo. Senão, após descontar a subvenção da proposta: Baixa se negativo; n = saldo ÷ ticket: n ≥ 5 Alta, 3 ≤ n < 5 Média, n < 3 Baixa. Exceção: 4114/26 = Média, definida pelo usuário.
 
@@ -20,16 +20,16 @@ Atualização de 11/12/2026: Transição Energética (4094/26 aprovada; não apr
 
 | Edital | Orçamento (R$ mi) | Aprovadas | Indeferidas | Reprovadas | Em análise | Subvenção aprovada (R$ mi) | Taxa histórica | Ticket médio (R$ mi) | Saldo para aprovação (R$ mi) |
 |---|---|---|---|---|---|---|---|---|---|
-| Economia Circular | 150,0 | 16 | 56 | 29 | 362 | 114,3 | 15,8% | 7,1 | 35,7 |
+| Economia Circular | 150,0 | 18 | 59 | 29 | 357 | 130,4 | 17,0% | 7,2 | 19,6 |
 | Mobilidade | 203,8 | 6 | 49 | 8 | 134 | 52,1 | 9,5% | 8,7 | 151,7 |
 | Semicon | 100,0 | 1 | 10 | 1 | 30 | 33,2 | 8,3% | 33,2 | 66,8 |
-| Tecnologias Digitais | 300,0 | 16 | 72 | 19 | 471 | 158,2 | 15,0% | 9,9 | 141,8 |
+| Tecnologias Digitais | 300,0 | 16 | 74 | 17 | 706 | 158,2 | 15,0% | 9,9 | 141,8 |
 | Transformação Mineral | 500,0 | 11 | 26 | 8 | 109 | 141,8 | 24,4% | 12,9 | 358,2 |
-| Transição Energética | 514,0 | 20 | 139 | 39 | 219 | 253,7 | 10,1% | 12,7 | 260,3 |
+| Transição Energética | 514,0 | 20 | 119 | 59 | 219 | 253,7 | 10,1% | 12,7 | 260,3 |
 | Cadeias Agro | 450,0 | 28 | 91 | 25 | 433 | 284,4 | 19,4% | 10,2 | 165,6 |
 | Saúde / Empresas | 300,0 | 18 | 97 | 20 | 175 | 172,7 | 13,3% | 9,6 | 127,3 |
 | Defesa | 600,0 | 9 | 35 | 5 | 55 | 291,1 | 18,4% | 32,3 | 308,9 |
-| **Total** | **3.117,8** | **125** | **575** | **154** | **1988** | **1.501,6** | | | **1.616,2** |
+| **Total** | **3.117,8** | **127** | **560** | **172** | **2218** | **1.517,8** | | | **1.600,0** |
 
 Observação: os totais de Mobilidade (134 em análise) e Cadeias Agro (433 em análise) seguem divergentes do BI (131 e 416). Ver pendências.
 
@@ -39,45 +39,47 @@ Observação: os totais de Mobilidade (134 em análise) e Cadeias Agro (433 em a
 
 | Ref | Empresa | Linha | Subvenção (R$ mi) | Posição | Saldo da fila (R$ mi) | Oportunidade |
 |---|---|---|---|---|---|---|
-| #2024227 | ROBERT BOSCH LIMITADA | Linha 1 | 6,9 | 135 de 362 (134 à frente), pela ordem de outubro | -115,9 | Muito baixa |
+| #2024227 | ROBERT BOSCH LIMITADA | Linha 1 | 6,9 | 119 de 357 (118 à frente), pela regra nova da fila | -125,6 | Muito baixa |
 
 ### Tecnologias Digitais
 
 | Ref | Empresa | Linha | Subvenção (R$ mi) | Posição | Saldo da fila (R$ mi) | Oportunidade |
 |---|---|---|---|---|---|---|
-| 4114/26 | BISB - BOSCH SOLUÇÕES INTEGRADAS | Linha 1 | 10,16 | 100 de 471 (99 à frente) | -4,5 | Muito baixa |
-| 4930/26 | ROBERT BOSCH LIMITADA | Linha 3 | 6,01 | 277 de 471 (276 à frente) | -266,2 | Muito baixa |
+| 4114/26 | BISB - BOSCH SOLUÇÕES INTEGRADAS | Linha 1 | 10,16 | 100 de 706 (99 à frente) | -4,6 | Muito baixa |
+| 4930/26 | ROBERT BOSCH LIMITADA | Linha 3 | 6,01 | 277 de 706 (276 à frente) | -266,2 | Muito baixa |
 
 ### Transição Energética
 
 | Ref | Empresa | Linha | Subvenção (R$ mi) | Posição | Saldo da fila (R$ mi) | Oportunidade |
 |---|---|---|---|---|---|---|
-| 4238/26 | ROBERT BOSCH LIMITADA | Linha 7 | 7,02 | 68 de 219 (67 à frente) | 174,4 | Alta |
+| 4238/26 | ROBERT BOSCH LIMITADA | Linha 7 | 7,02 | 62 de 219 (61 à frente) | 182,1 | Alta |
 
-Posição do CGC-Sensor pela sequência do print de em análise de 11/12. Com a mesma sequência, a 4067/26 (Remotia Serviços) passou de reprovada para em análise.
+Posição do CGC-Sensor pela regra nova da fila (fase, data de envio, sequência), na reavaliação de 11/12 validada em 14/12. Com a mesma sequência, a 4067/26 (Remotia Serviços) passou de reprovada para em análise.
 
 ## Aprovadas por edital
 
-### Economia Circular (16 aprovadas)
+### Economia Circular (18 aprovadas)
 
 | Ref | Proponente | Linha | UF | Subvenção (R$ mi) | Status do contrato | Descrição resumida |
 |---|---|---|---|---|---|---|
-| 2596/26 | Veronese Indústria de Produtos Químicos LTDA | L1 | SP | 4,9 | Em contratação | Sim |
 | 0508/26 | Kata Machines & Systems LTDA | L4 | PR | 5,0 | Em Execução | Sim |
 | 0540/26 | WATERFY PARTNERS PARTICIPACOES S.A | L3 | SP | 5,6 | Em Execução | Sim |
 | 0541/26 | Yattó Economia Circular LTDA. | L4 | SP | 9,0 | Em Execução | Sim |
+| 0757/26 | Pullup Soluções em Sistemas Eletrônicos Ltda. | L3 | SP | 5,5 | Em contratação | Sim |
 | 0766/26 | INPAR INDUSTRIAL LTDA | L1 | PA | 8,3 | Em Execução | Sim |
+| 0788/26 | NEW HOPE ECOTECH NEGOCIOS SOCIAIS E GESTAO EMPRESARIAL LTDA | L1 | SP | 7,3 | Em contratação | Não |
 | 0799/26 | GLOBAL DRONES LTDA | L3 | SC | 7,5 | Em Execução | Sim |
 | 0803/26 | PARANOA INDUSTRIA DE BORRACHA LTDA | L1 | SP | 6,7 | Em Execução | Sim |
+| 0804/26 | Linecontrol Comercio Importação e Exportação LTDA | L3 | SP | 8,5 | Em contratação | Sim |
 | 1044/26 | Sanesoluti Com de Instrumentacao e Controle Ltda | L3 | SP | 10,6 | Em Execução | Sim |
 | 2545/26 | Cencoderma Instituicao de Pesquisa e Desenvolvimento de Cosmeticos LTDA | L1 | PR | 5,9 | Em contratação | Sim |
 | 2547/26 | TORRE FORTE ENGENHARIA LTDA | L1 | MS | 6,3 | Em Execução | Sim |
+| 2596/26 | Veronese Indústria de Produtos Químicos LTDA | L1 | SP | 4,9 | Em contratação | Sim |
 | 2598/26 | Acrel Distribuidora de Mangueiras Ltda | L1 | SC | 5,1 | Em Execução | Sim |
 | 3125/26 | TUPY S.A. | L1 | SC | 13,5 | Em contratação | Sim |
-| 0757/26 | Pullup Soluções em Sistemas Eletrônicos Ltda. | L3 | SP | 5,5 | Em contratação | Sim |
-| 0804/26 | Linecontrol Comercio Importação e Exportação LTDA | L3 | SP | 8,5 | Em contratação | Sim |
 | 3178/26 | IQX - INOVE QUALYX TECNOLOGIAS SUSTENTÁVEIS DE APOIO À EMPRESAS LTDA | L1 | SP | 5,1 | Em contratação | Sim |
 | 3815/26 | Soma Negócios Inclusivos Ltda | L1 | PR | 6,6 | Em contratação | Sim |
+| 3898/26 | TRUGHEL INDUSTRIA E COMERCIO DE PLASTICOS LTDA | L4 | RS | 8,8 | Em contratação | Não |
 
 ### Mobilidade (6 aprovadas)
 
@@ -232,9 +234,10 @@ Posição do CGC-Sensor pela sequência do print de em análise de 11/12. Com a 
 
 - Razão social e nome fantasia dos CNPJs (997 CNPJs únicos nas propostas em análise dos três editais Bosch): depende de planilha com CNPJ, razão social, nome fantasia e CNAE.
 - Títulos de algumas aprovadas diferentes do nome no resumo publicável (ex.: 2545 "ResiTEC" vs "ResiTech"; 2547 e 2598 com títulos longos).
-- Descrição resumida ausente: 3009/26 (KRILLTECH) e 3206/26 (CISA), do Cadeias Agro. Preciso do texto para cadastrar.
+- Descrição resumida ausente: 0788/26 (NEW HOPE ECOTECH) e 3898/26 (TRUGHEL), da Economia Circular, aprovadas em 11/12; 3009/26 (KRILLTECH) e 3206/26 (CISA), do Cadeias Agro. Preciso do texto para cadastrar.
 - Mobilidade: em análise 134 no painel contra 131 no BI (3 de diferença). Lista de em análise de 20/11 recebida em partes; 2365561 lido como 2365651, a confirmar.
 - Cadeias Agro: em análise 433 no painel contra 416 no BI, e solicitado R$ 4.344,6 mi contra R$ 4.168 mi. Lista de em análise em 7 partes ainda não transcrita por completo.
 - Transformação Mineral: faltam casar 30 códigos novos e 26 entradas "#" do painel por CNPJ e valor.
-- Visão Geral: "Propostas submetidas" segue em 2.769, e a soma por proposta é maior após as inclusões. Verificar a origem do total.
+- Visão Geral: cards recalculados em 14/12 pela soma das propostas do painel (3.077 submetidas, 127 aprovadas, 732 indeferidas e reprovadas, R$ 1.517,8 mi aprovados, saldo de R$ 1.600,0 mi). A base Out/26 (2.769 submetidas) foi mantida como comparação.
+- Oportunidade da 4114/26: a regra acima cita exceção "Média", mas painel e registro mostram Muito baixa. Aguardando confirmação.
 - Próxima atualização: 27/11/2026.
